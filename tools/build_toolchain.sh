@@ -22,7 +22,7 @@ wget -nc https://ftp.gnu.org/gnu/gcc/gcc-14.2.0/gcc-14.2.0.tar.gz
 wget -nc https://ftp.gnu.org/gnu/mpfr/mpfr-4.2.1.tar.gz
 wget -nc https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz
 wget -nc https://ftp.gnu.org/gnu/mpc/mpc-1.3.1.tar.gz
-wget -nc https://ftp.gnu.org/gnu/isl/isl-0.26.tar.xz
+wget -nc https://ftp.gnu.org/gnu/isl/isl-0.27.tar.xz
 
 # Extract
 tar -xf binutils-2.43.tar.gz
@@ -30,14 +30,14 @@ tar -xf gcc-14.2.0.tar.gz
 tar -xf mpfr-4.2.1.tar.gz
 tar -xf gmp-6.3.0.tar.xz
 tar -xf mpc-1.3.1.tar.gz
-tar -xf isl-0.26.tar.xz
+tar -xf isl-0.27.tar.xz
 
 # Move dependencies into gcc source
 cd gcc-14.2.0
 ln -sf ../mpfr-4.2.1 mpfr
 ln -sf ../gmp-6.3.0 gmp
 ln -sf ../mpc-1.3.1 mpc
-ln -sf ../isl-0.26 isl
+ln -sf ../isl-0.27 isl
 cd ..
 
 # Build binutils
